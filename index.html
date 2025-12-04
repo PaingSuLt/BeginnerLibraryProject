@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="library.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="center">
+        <h1>Library</h1>
+        <button id="add">Add Book</button>
+        <form id="form" style="display: none;">
+            <div class="inputStyle">
+                <label for="inputTitle">Title</label>
+                <input type="text" id="inputTitle" required>
+            </div>
+
+            <div class="inputStyle">
+                <label for="inputAuthor">Author</label>
+                <input type="text" id="inputAuthor" required>
+            </div>
+
+            <div class="inputStyle">
+                <label for="inputPages">Pages</label>
+                <input type="number" id="inputPages"  min="1" required>
+            </div>
+            <div class="inputStyle" id="submitDiv">
+                <button type="submit" id="Submit">submit</button>
+            </div>
+        </form>
+    </div>
+
+    
+    </form>
+
+    <div id="displaySection">
+        <div id="displayBooks">
+            <h6 id="title">Atomic Habits</h6>
+            <div class="labels">
+                <div class="styleLabels">Author</div>
+                <div id="author" class="values">dontknow</div>
+            </div>
+            <div class="labels">
+                <div class="styleLabels">Pages</div>
+                <div id="pages" class="values">69</div>
+            </div>
+            <div class="labels">
+                <div class="styleLabels">Status</div>
+                <div id="read" class="values">pillow</div>
+            </div>
+        </div>
+
+        <div id="displayBooks">
+            <h6 id="title">Atomic Habits</h6>
+            <div class="labels">
+                <div class="styleLabels">Author</div>
+                <div id="author" class="values">dontknow</div>
+            </div>
+            <div class="labels">
+                <div class="styleLabels">Pages</div>
+                <div id="pages" class="values">69</div>
+            </div>
+            <div class="labels">
+                <div class="styleLabels">Status</div>
+                <div id="read" class="values">pillow</div>
+            </div>
+        </div>
+
+        <div id="display" style="display: none;">
+            <h6 id="displayTitle">Atomic Habits</h6>
+            <div class="labels">
+                <div class="styleLabels">Author</div>
+                <div id="displayAuthor" class="values">dontknow</div>
+            </div>
+            <div class="labels">
+                <div class="styleLabels">Pages</div>
+                <div id="displayPages" class="values">69</div>
+            </div>
+            <div class="labels">
+                <div class="styleLabels">Status</div>
+                <div id="displayRead" class="values">pillow</div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
